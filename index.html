@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Freelance Market Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="sidebar">
+        <h2>Dashboard</h2>
+        <ul>
+            <li>Overview</li>
+            <li>Clients</li>
+            <li>Analytics</li>
+            <li>Settings</li>
+        </ul>
+    </div>
+
+    <div class="main">
+
+        <header class="header">
+            <input type="text" id="searchInput" placeholder="Search clients..." />
+        </header>
+
+         <div class="cards">
+            <div class="card" data-filler="all">
+                <h3>Total Clients</h3>
+                <p id="clientsCount">0</p>
+           </div>
+           <div class="card" data-filler="Completed">
+            <h3>Completed</h3>
+            <p id="completedCount">0</p>
+           </div>
+           <div class="card" data-filler="In Progress">
+            <h3>In Progress</h3>
+            <p id="progressCount">$0</p>
+           </div>
+        </div>
+
+
+        <div class="form-container">
+            <h2>Add New Client</h2>
+            <input type="text" id="nameInput" placeholder="Client name">
+            <input type="text" id="projectInput" placeholder="Project name">
+            <select id="statusInput">
+                <option value="Completed">Completed</option>
+                <option value="In Progress">In Progress</option>
+            </select>
+            <button id="addClientBtn">Add Client</button>
+        </div>
+
+
+        <div class="table-container">
+            <h2>Clients</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Project</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="clientsTable"></tbody>
+            </table>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>  
+  </body>
+
+
+</html>
